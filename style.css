@@ -1,0 +1,152 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f9f9fb;
+    color: #333;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px;
+}
+
+.about {
+    max-width: 500px;
+}
+
+.about h1 {
+    color: #ff0077;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.about p {
+    line-height: 1.6;
+    margin: 10px 0;
+}
+
+.technologies,
+.tools {
+    margin-top: 20px;
+}
+
+.technologies h3,
+.tools h3 {
+    color: #ff0077;
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.technologies ul,
+.tools ul {
+    list-style: circle;
+    margin-left: auto;
+    font-size: 15px;
+
+}
+
+.animation {
+    position: relative;
+    width: 300px;
+    height: 300px;
+}
+
+.cube {
+    width: 150px;
+    height: 150px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform-style: preserve-3d;
+    animation: rotate 13s infinite linear;
+}
+@keyframes rotate {
+    0% {
+        transform: translate(-50%, -50%) rotateX(-20deg) rotateY(0deg);
+    }
+
+    100% {
+        transform: translate(-50%, -50%) rotateX(-20deg) rotateY(360deg);
+    }
+}
+.face {
+    position: absolute;
+    width: 150px;
+    height: 150px;
+    border: 2px solid pink;
+    background: rgba(255, 192, 203, 0.05);
+}
+
+.front {
+    transform: translateZ(75px);
+}
+
+.back {
+    transform: rotateY(180deg) translateZ(75px);
+}
+
+.left {
+    transform: rotateY(-90deg) translateZ(75px);
+}
+
+.right {
+    transform: rotateY(90deg) translateZ(75px);
+}
+
+.top {
+    transform: rotateX(90deg) translateZ(75px);
+}
+
+.bottom {
+    transform: rotateX(-90deg) translateZ(75px);
+}
+.dot {
+    position: absolute;
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #ff0077, #e082d9);
+    animation: float 6s infinite ease-in-out;
+    
+}
+
+@keyframes float {
+
+    0%,
+    100% {
+        transform: translateY(30) scale(2);
+        opacity: 1;
+    }
+
+    50% {
+        transform: translateY(-80px) scale(1.5);
+        opacity: 0.6;
+    }
+}
+.dot:nth-child(2) {
+    top: 20px;
+    left: 140px;
+    animation-delay: 0s;
+}
+
+.dot:nth-child(3) {
+    top: 60px;
+    left: 200px;
+    animation-delay: 1s;
+}
+
+.dot:nth-child(4) {
+    top: 100px;
+    left: 250px;
+    animation-delay: 2s;
+}
+
+.dot:nth-child(5) {
+    top: 150px;
+    left: 200px;
+    animation-delay: 3s;
+}
+
+.dot:nth-child(6) {
+    top: 200px;
+    left: 220px;
+    animation-delay: 4s;
+}
